@@ -6,7 +6,7 @@ I build healthcare data and AI products that turn clinical data and hard product
 
 - [Try CensusChat's public county pages](https://hollandkevint.github.io/CensusChat/) · [Read its testing guide](https://github.com/hollandkevint/CensusChat/blob/main/docs/testing/TESTING_GUIDE.md).
 - [Read a Data Product Operator decision packet](https://github.com/hollandkevint/data-product-operator#example-one-weekly-packet) · [Inspect its analytics-agent sample grader](https://github.com/hollandkevint/data-product-operator/blob/main/team-loop/README.md#sample-grader).
-- [Read the ThinkHaven open method](https://github.com/hollandkevint/thinkhaven-method-kit#the-flow) · [Try ThinkHaven](https://thinkhaven.co/).
+- [Read the ThinkHaven open method](https://github.com/hollandkevint/thinkhaven-method-kit#the-flow) · [Read the method-kit quickstart](https://github.com/hollandkevint/thinkhaven-method-kit#quickstart).
 
 ## Open-source work
 
