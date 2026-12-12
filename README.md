@@ -4,11 +4,21 @@ I lead and build healthcare data and AI products that people trust, buy, and use
 
 I have spent more than 10 years turning clinical data, research workflows, and hard product decisions into working systems. I work close enough to the implementation to test failure cases and make product tradeoffs with engineers and clinicians.
 
+The public work below follows one pattern: let AI help with the work, but keep the data boundary, evaluation, and decision owner visible.
+
 ## Flagship build: CensusChat
 
 [CensusChat](https://github.com/hollandkevint/CensusChat) is a natural-language interface for US Census data, built for healthcare strategy teams.
 
 The key product decision sits between the model and the database: generated SQL must pass a validation layer before DuckDB executes it. The repository includes the working application, test suite, safety controls, documentation, and the limitations I found while building it.
+
+## Builds you can inspect
+
+These are three good places to start if you want to see how I build:
+
+- **[CensusChat](https://github.com/hollandkevint/CensusChat)** — Ask US Census data questions in plain English, with a validation layer between generated SQL and DuckDB. [Try the public county pages](https://hollandkevint.github.io/CensusChat/) · [Read the testing guide](https://github.com/hollandkevint/CensusChat/blob/main/docs/testing/TESTING_GUIDE.md).
+- **[Data Product Operator](https://github.com/hollandkevint/data-product-operator)** — An open operating system for data-product teams, with Claude Code skills and Team Loop decision packets. [See the weekly decision packet](https://github.com/hollandkevint/data-product-operator#example-one-weekly-packet) · [Read the analytics-agent sample grader](https://github.com/hollandkevint/data-product-operator/blob/main/team-loop/README.md#sample-grader).
+- **[ThinkHaven Method Kit](https://github.com/hollandkevint/thinkhaven-method-kit)** — Open prompts, skills, and playbooks for pressure-testing product and business decisions before committing. [Read the open method](https://github.com/hollandkevint/thinkhaven-method-kit#the-flow) · [Try the live product](https://thinkhaven.co/).
 
 ## Other open-source work
 
